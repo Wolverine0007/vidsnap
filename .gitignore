@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environments
+.env
+venv/
+ENV/
+env/
+.venv/
+
+# Local configuration
+cookies.txt
+
+# Temp downloads
+downloads/*
+!downloads/.gitkeep
